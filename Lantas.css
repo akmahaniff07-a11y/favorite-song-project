@@ -1,0 +1,139 @@
+/* Lantas.css - Versi Merah-Merah */
+
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 🌶️ Gaya untuk seluruh halaman (Background Merah Hangat) */
+body {
+  /* Menggunakan Flexbox untuk menengahkan konten */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  /* Warna merah gelap yang hangat */
+  background-color: #8b0000;
+}
+
+/* Kontainer utama untuk konten (Card) */
+.section {
+  width: 90%;
+  max-width: 600px;
+  padding: 30px;
+  /* Latar belakang kontras (Putih/Off-White) */
+  background-color: #fcfcfc;
+  border-radius: 15px;
+  /* Bayangan dengan warna merah lembut */
+  box-shadow: 0 10px 30px rgba(139, 0, 0, 0.4);
+  text-align: center;
+  margin: 20px auto;
+}
+
+.judul {
+  text-align: center;
+}
+
+.judul h3 {
+  font-size: 2em;
+  /* Warna teks utama (Merah terang) */
+  color: #ff4500;
+}
+
+.judul p {
+  color: #a52a2a; /* Cokelat kemerahan */
+  margin-bottom: 15px;
+}
+
+/* Gaya Gambar (Bulat Sempurna) */
+.judul .image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  /* Border merah tebal */
+  border: 5px solid #ff6347;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+.judul .image:hover {
+  transform: scale(1.05);
+}
+
+/* Garis Pemisah (Merah pudar) */
+hr {
+  border: 0;
+  height: 1px;
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0), #ff4500, rgba(0, 0, 0, 0));
+}
+
+/* Gaya Audio Button Kustom (PLAY SONG) */
+.audio-toggle {
+  /* Warna merah menyala */
+  background-color: #ff4500;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.1s;
+  margin: 15px auto;
+  display: block;
+  box-shadow: 0 4px 6px rgba(139, 0, 0, 0.4);
+}
+
+.audio-toggle:hover {
+  background-color: #cc3700; /* Merah yang sedikit lebih gelap */
+}
+
+/* Styling Lirik Lagu */
+pre {
+  text-align: left;
+  white-space: pre-wrap;
+  font-family: 'Georgia', serif;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #444;
+  padding: 15px;
+  /* Border merah tipis */
+  border: 1px solid #ff4500;
+  background-color: #fff0f0; /* Latar belakang lirik sangat muda kemerahan */
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+/* Styling Tombol Spotify dan Kembali */
+.spotify,
+.kembali {
+  /* Warna merah bata/marun */
+  background-color: #a52a2a;
+  border-radius: 50px;
+  display: block;
+  width: 120px;
+  height: 35px;
+  margin: 15px auto;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.spotify a,
+.kembali a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: bold;
+  line-height: 35px;
+  display: block;
+}
+
+/* Menyembunyikan elemen audio asli */
+#myAudio {
+  display: none;
+}

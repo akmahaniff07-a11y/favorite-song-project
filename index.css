@@ -1,0 +1,91 @@
+/* index.css */
+
+/* ... (Kode reset dan font-family tetap sama) ... */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 🎨 Gaya untuk seluruh halaman (BACKGROUND MENYALA) 💡 */
+body {
+  /* Gunakan gradien yang lebih menarik dengan ukuran besar */
+  background: linear-gradient(-45deg, #f59451, /* Oranye lembut */ #ff6347, /* Tomato/Merah */ #ffbb77, /* Peach */ #e05060 /* Merah kecoklatan */);
+
+  /* Ukuran background sangat besar untuk memungkinkan pergerakan */
+  background-size: 400% 400%;
+
+  /* Terapkan animasi yang akan kita definisikan di bawah */
+  animation: gradient-animation 15s ease infinite;
+
+  /* Aktifkan Flexbox untuk menengahkan konten utama */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* ⚙️ Keyframes untuk Animasi Gradien */
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%; /* Mulai di kiri atas */
+  }
+  50% {
+    background-position: 100% 50%; /* Pindah ke kanan bawah */
+  }
+  100% {
+    background-position: 0% 50%; /* Kembali ke awal */
+  }
+}
+
+/* Kontainer utama untuk konten (Card) */
+.section {
+  width: 90%;
+  max-width: 400px;
+  padding: 25px; /* Sedikit lebih besar */
+  /* Warna latar belakang semi-transparan agar animasi terlihat */
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3); /* Bayangan yang lebih kuat */
+  text-align: center;
+  /* Tambahkan efek blur pada background card (opsional, untuk tampilan glassmorphism) */
+  /* backdrop-filter: blur(5px); */
+}
+
+/* Gaya untuk Navbar/Header */
+.navbar {
+  padding: 10px 0;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #e05060; /* Garis pemisah yang lebih tebal */
+}
+
+.navbar h3 {
+  color: #3b3a3a;
+  font-size: 1.8em;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Gaya untuk Gambar */
+.section img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover; /* Penting agar gambar tidak terdistorsi saat dibuat bulat */
+  margin: 20px auto; /* Menengahkan gambar */
+  border-radius: 50%;
+  border: 5px solid #ff6347; /* Border tebal di sekitar gambar */
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+/* Efek keren saat kursor melewati gambar */
+.section img:hover {
+  transform: scale(1.1) rotate(5deg); /* Membesar dan sedikit berputar */
+  box-shadow: 0 0 20px rgba(255, 99, 71, 0.8); /* Glow menyala */
+}
+
+.highlight {
+  color: #ff6347; /* Warna utama, cocok dengan background */
+  font-weight: 700;
+}

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <title>FAVORITE SONG</title>
+
+    <link
+      rel="stylesheet"
+      href="Lantas.css"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      href="download.jpg"
+    />
+  </head>
+
+  <body>
+    <div class="section">
+      <div class="judul">
+        <h3>Lantas</h3>
+
+        <p>Lagu Juicy Luicy : 2020</p>
+
+        <a
+          href="https://youtu.be/pagiHshKe_0?si=jmAtMlkp3QacJ3RA"
+          title="goes to vidio klip"
+        >
+          <img
+            class="image"
+            src="download.jpg"
+            alt="Album Juicy Luicy"
+          />
+        </a>
+      </div>
+
+      <hr />
+      <br />
+
+      <audio
+        id="myAudio"
+        src="Juicy Luicy Lantas Official Lyric Video.mp3"
+        muted
+      ></audio>
+
+      <button
+        class="audio-toggle"
+        id="playPauseButton"
+      >
+        PLAY SONG ►
+      </button>
+
+      <button class="spotify">
+        <a
+          class="Mysong"
+          href="https://open.spotify.com/track/1ZPVEo8RfmrEz8YAD5n6rW?si=NUSIRY8NS9ahDPv18iuQoQ"
+          title="goes to spotify"
+        >
+          Full nya</a
+        >
+      </button>
+      <br />
+
+      <pre>
+Lima hari sudah kurindu
+Tak bisa ku menghubungimu
+Kau sedang dengan dirinya
+Sedang kita rahasia
+Kapankah kau ada waktu
+Sembunyi untuk bertemu
+
+Baru kau sapa kutersipu
+Kau puji lupa amarahku
+Karena kau paling tahu
+Cara lemahkan hatiku
+Walau tak ada yang pasti
+Yang kau beri hanya mimpi
+
+Lantas mengapa ku masih menaruh hati
+Padahal kutahu kau t'lah terikat janji
+Keliru ataukah bukan tak tahu
+Lupakanmu tapi aku tak mau
+
+Oh wo
+Baru kau sapa kutersipu (tersipu)
+Kau puji lupa amarahku
+Karena kau paling tahu (paling tahu)
+Cara lemahkan hatiku (hatiku)
+Walau tak ada yang pasti
+Yang kau beri hanya mimpi
+
+Lantas mengapa ku masih menaruh hati
+Padahal kutahu kau t'lah terikat janji
+Keliru ataukah bukan tak tahu
+Lupakanmu tapi aku tak mau
+
+Pantaskah aku menyimpan rasa cemburu
+Padahal bukan aku yang memilikimu
+Sanggup sampai kapankah ku tak tahu
+Akankah akal sehat menyadarkanku
+
+Oh wo
+Uh
+
+Lantas mengapa ku masih menaruh hati
+
+Lantas mengapa ku masih menaruh hati
+Padahal kutahu kau t'lah terikat janji
+Keliru ataukah bukan tak tahu
+Lupakanmu tapi aku tak mau (pantaskah ku)
+
+Pantaskah aku (ku menyimpan)
+Untuk menyimpan (rasa cemburu)
+Karna bukan aku yang milikimu
+Sanggup sampai kapankah ku tak tahu
+Akankah akal sehat menyadarkanku
+      </pre>
+
+      <button
+        class="kembali"
+        title="kembali ke awal"
+      >
+        <a href="index.html">KEMBALI</a>
+      </button>
+    </div>
+
+    <script>
+      const audio = document.getElementById('myAudio');
+      const button = document.getElementById('playPauseButton');
+
+      button.addEventListener('click', () => {
+        if (audio.paused) {
+          // Saat tombol diklik, pastikan audio tidak lagi di-mute
+          audio.muted = false;
+          audio.play();
+          button.textContent = 'PAUSE ⏸️';
+        } else {
+          audio.pause();
+          button.textContent = 'PLAY SONG ►';
+        }
+      });
+    </script>
+  </body>
+</html>
